@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ayrji1Ac37k=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\tobia\\Desktop\\PianoBleBridge\\PianoBleBridge.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\tobia\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.19041.57\\microsoft.windows.sdk.net.ref.10.0.19041.57.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,14 @@
+C:\Users\tobia\Desktop\PianoBleBridge\bin\Debug\net10.0\PianoBleBridge.exe
+C:\Users\tobia\Desktop\PianoBleBridge\bin\Debug\net10.0\PianoBleBridge.deps.json
+C:\Users\tobia\Desktop\PianoBleBridge\bin\Debug\net10.0\PianoBleBridge.runtimeconfig.json
+C:\Users\tobia\Desktop\PianoBleBridge\bin\Debug\net10.0\PianoBleBridge.dll
+C:\Users\tobia\Desktop\PianoBleBridge\bin\Debug\net10.0\PianoBleBridge.pdb
+C:\Users\tobia\Desktop\PianoBleBridge\obj\Debug\net10.0\PianoBleBridge.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tobia\Desktop\PianoBleBridge\obj\Debug\net10.0\PianoBleBridge.AssemblyInfoInputs.cache
+C:\Users\tobia\Desktop\PianoBleBridge\obj\Debug\net10.0\PianoBleBridge.AssemblyInfo.cs
+C:\Users\tobia\Desktop\PianoBleBridge\obj\Debug\net10.0\PianoBleBridge.csproj.CoreCompileInputs.cache
+C:\Users\tobia\Desktop\PianoBleBridge\obj\Debug\net10.0\PianoBleBridge.dll
+C:\Users\tobia\Desktop\PianoBleBridge\obj\Debug\net10.0\refint\PianoBleBridge.dll
+C:\Users\tobia\Desktop\PianoBleBridge\obj\Debug\net10.0\PianoBleBridge.pdb
+C:\Users\tobia\Desktop\PianoBleBridge\obj\Debug\net10.0\PianoBleBridge.genruntimeconfig.cache
+C:\Users\tobia\Desktop\PianoBleBridge\obj\Debug\net10.0\ref\PianoBleBridge.dll
