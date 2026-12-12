@@ -5,6 +5,9 @@
 
 This is a Midi keyboard. 
 - It uses touch sensors that sense your electromagnetical field and activate sending a signal to the waveshare ESP32 S3 Zero
+- i made it for my friend who loves playing the piano
+- It works by the touch sensorss send a signal to the esp what then tells your computer what to play, it also has a button and a knob that control the instrument type and reverb
 - It works like a electric keyboard, with switches, buttons, knobs, and sliders that control the sound
+- Its meant to imitate instruments  in a pocket sized way
 - The sound is output from your computer that is running the Controller.py
 
